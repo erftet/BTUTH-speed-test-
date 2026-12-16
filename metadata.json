@@ -1,0 +1,6 @@
+{
+  "name": "SpeedTest Glass",
+  "description": "SpeedTest Liquid Glass – BTUTH Edition: Real-time internet speed test, Cloudflare & LibreSpeed server diagnostics, 1.1.1.1 DNS latency, network telemetry, and iOS 27 inspired Liquid Glass UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
